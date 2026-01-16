@@ -1,0 +1,11 @@
+pip freeze > requirements.txt
+```
+
+Or manually create it with your dependencies:
+```
+openai
+pandas
+scikit-learn
+numpy
+joblib
+requests

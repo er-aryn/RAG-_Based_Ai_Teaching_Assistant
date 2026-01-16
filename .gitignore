@@ -1,0 +1,47 @@
+# API Keys and sensitive data
+*.env
+.env
+
+# Large files
+*.mp3
+*.mp4
+*.wav
+*.m4a
+*.flac
+*.ogg
+*.webm
+*.mpeg
+*.mpga
+*.oga
+rag_all_audios/
+videos/
+
+# Generated files
+jsons/
+*.joblib
+*.pkl
+prompt.txt
+response.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+dsenv/
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
